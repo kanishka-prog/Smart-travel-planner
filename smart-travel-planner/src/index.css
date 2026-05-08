@@ -1,0 +1,28 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', Arial, sans-serif;
+  background-color: #f4faf7;
+  color: #1e2d24;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+
+input {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
